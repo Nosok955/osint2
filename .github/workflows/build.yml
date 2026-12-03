@@ -180,10 +180,10 @@ jobs:
         echo '}' >> app/src/main/java/com/example/locker/MainActivity.java
         echo 'class AdminReceiver extends DeviceAdminReceiver {}' >> app/src/main/java/com/example/locker/MainActivity.java
 
-    - name: set up JDK 11
+    - name: set up JDK 17
       uses: actions/setup-java@v3
       with:
-        java-version: '11'
+        java-version: '17'
         distribution: 'temurin'
         
     - name: Build with Gradle
